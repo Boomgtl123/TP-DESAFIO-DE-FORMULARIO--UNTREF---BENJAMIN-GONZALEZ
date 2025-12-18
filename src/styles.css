@@ -1,0 +1,53 @@
+:root{
+  --brand:#1f7a3a;
+  --brand2:#0f5a27;
+  --bg:#f6f7fb;
+}
+
+body{
+  background: var(--bg);
+}
+
+.app-shell{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding:28px 12px;
+}
+
+.brand-bar{
+  background: linear-gradient(90deg, var(--brand), var(--brand2));
+  color:#fff;
+  border-radius:16px;
+  padding:14px 18px;
+  box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.card-soft{
+  border:0;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.form-control, .btn{
+  border-radius:12px;
+}
+
+.nav-pills .nav-link{
+  border-radius:999px;
+  font-weight:600;
+}
+
+.nav-pills .nav-link.active{
+  background: var(--brand);
+}
+
+.hint{
+  font-size:.92rem;
+  color:#6c757d;
+}
+
+.small-muted{
+  font-size:.9rem;
+  color:#6c757d;
+}

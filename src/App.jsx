@@ -32,8 +32,7 @@ export default function App() {
               <div className="col-12 col-lg-5">
                 <h1 className="h3 fw-bold mb-2">Acceso</h1>
                 <p className="hint mb-3">
-                  Cambiá entre <b>Registro</b> y <b>Login</b>. Al enviar verás un
-                  mensaje de <b>éxito</b> o <b>error</b> según las validaciones.
+            
                 </p>
 
                 <ul className="nav nav-pills gap-2">
@@ -67,7 +66,7 @@ export default function App() {
                 </div>
 
                 <div className="mt-3 small-muted">
-                  Tip: probá dejar campos vacíos o usar contraseña corta para ver los errores.
+                  
                 </div>
               </div>
 
